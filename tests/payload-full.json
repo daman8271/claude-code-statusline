@@ -36,11 +36,11 @@
   "rate_limits": {
     "five_hour": {
       "used_percentage": 34,
-      "resets_at": 4102444800
+      "resets_at": 1780776000
     },
     "seven_day": {
       "used_percentage": 61,
-      "resets_at": 4102444800
+      "resets_at": 1781208000
     }
   },
   "exceeds_200k_tokens": false
