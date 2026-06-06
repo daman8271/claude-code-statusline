@@ -1,0 +1,24 @@
+{
+  "//": "Optional personalization for the statusline variants. Copy to ~/.claude/statusline-config.json and edit. Every key is optional — missing keys fall back to the defaults shown here.",
+
+  "//motto": "Text pinned to the right edge of line 1. Empty string hides it.",
+  "motto": "",
+
+  "//motto_color": "Hex color (#RRGGBB) for the motto and the XP level bar.",
+  "motto_color": "#BF00FF",
+
+  "//motto_margin": "Columns between the motto and the terminal's right edge.",
+  "motto_margin": 4,
+
+  "//pins": "Showcase agent names always shown on line 2, prefixed with @. Takes precedence over the legacy ~/.claude/statusline-pinned-agents.txt (one name per line) when non-empty.",
+  "pins": [],
+
+  "//bar_labels": "Prefixes for the two health bars: the context-window bar and the 5-hour rate-limit bar. RPG defaults: MP (mana = context) and STA (stamina = rate limit).",
+  "bar_labels": {
+    "context": "MP",
+    "limit": "STA"
+  },
+
+  "//danger_threshold": "Bar fill ratio (0..1) at which the pulsing '💀 DANGER' boss-mode warning appears, for either bar.",
+  "danger_threshold": 0.9
+}
