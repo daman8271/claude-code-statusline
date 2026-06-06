@@ -1,0 +1,47 @@
+{
+  "hook_event_name": "Status",
+  "session_id": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+  "transcript_path": "/root/.claude/projects/-root-claude-code-statusline/f47ac10b-58cc-4372-a567-0e02b2c3d479.jsonl",
+  "cwd": "/root/claude-code-statusline",
+  "version": "2.1.167",
+  "model": {
+    "id": "claude-opus-4-8[1m]",
+    "display_name": "Opus 4.8 (1M context)"
+  },
+  "workspace": {
+    "current_dir": "/root/claude-code-statusline",
+    "project_dir": "/root/claude-code-statusline"
+  },
+  "output_style": {
+    "name": "default"
+  },
+  "cost": {
+    "total_cost_usd": 1.4327,
+    "total_duration_ms": 5417000,
+    "total_api_duration_ms": 318452,
+    "total_lines_added": 412,
+    "total_lines_removed": 38
+  },
+  "context_window": {
+    "context_window_size": 1000000,
+    "total_input_tokens": 123456,
+    "total_output_tokens": 8901,
+    "current_usage": {
+      "input_tokens": 116000,
+      "output_tokens": 2345,
+      "cache_creation_input_tokens": 4096,
+      "cache_read_input_tokens": 98765
+    }
+  },
+  "rate_limits": {
+    "five_hour": {
+      "used_percentage": 34,
+      "resets_at": 4102444800
+    },
+    "seven_day": {
+      "used_percentage": 61,
+      "resets_at": 4102444800
+    }
+  },
+  "exceeds_200k_tokens": false
+}
